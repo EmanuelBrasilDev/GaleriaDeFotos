@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeria de Imagens com Filtros</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🖼️ Galeria de Imagens</h1>
+    <p>Filtre por categoria: natureza, tecnologia ou arte.</p>
+  </header>
+
+  <nav class="filtros">
+    <button class="ativo" data-filter="all">Todas</button>
+    <button data-filter="natureza">Natureza</button>
+    <button data-filter="tech">Tecnologia</button>
+    <button data-filter="arte">Arte</button>
+  </nav>
+
+  <section class="galeria">
+    <div class="item natureza"><img src="https://super.abril.com.br/wp-content/uploads/2019/06/site_temponatureza.png?w=720&h=440&crop=1" alt="Natureza"></div>
+    <div class="item natureza"><img src="https://img.odcdn.com.br/wp-content/uploads/2024/05/shutterstock_2261596665-1.jpg" alt="Natureza"></div>
+    <div class="item tech"><img src="https://i0.wp.com/blog.portaleducacao.com.br/wp-content/uploads/2022/02/365-O-que-e%CC%81-tecnologia_.jpg?fit=740%2C416&ssl=1" alt="Tecnologia"></div>
+    <div class="item tech"><img src="https://ravel.com.br/blog/wp-content/uploads/2023/02/Tendencias-de-tecnologia-2023-Capa.jpg" alt="Tecnologia"></div>
+    <div class="item arte"><img src="https://s5.static.brasilescola.uol.com.br/be/2024/01/arte-renascentista.jpg" alt="Arte"></div>
+    <div class="item arte"><img src="https://conhecimentocientifico.r7.com/wp-content/uploads/2021/05/historia-da-arte-o-que-e-periodos-historicos-modelos-sociais-e-culturais.jpg" alt="Arte"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

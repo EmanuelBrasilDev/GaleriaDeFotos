@@ -1,0 +1,82 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: "Poppins", sans-serif;
+    background: #f9f9f9;
+    color: #333;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  /* Header */
+  header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    color: #222;
+  }
+  
+  header p {
+    color: #555;
+    margin-bottom: 20px;
+  }
+  
+  /* Botões de filtro */
+  .filtros {
+    margin-bottom: 20px;
+  }
+  
+  .filtros button {
+    background: #eee;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+  }
+  
+  .filtros button:hover {
+    background: #333;
+    color: #fff;
+  }
+  
+  .filtros .ativo {
+    background: #007BFF;
+    color: white;
+  }
+  
+  /* Galeria */
+  .galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+  }
+  
+  .galeria .item {
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.4s ease;
+  }
+  
+  .galeria .item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+  }
+  
+  .galeria .item:hover {
+    transform: scale(1.05);
+  }
+  
+  .galeria .item img:hover {
+    filter: brightness(90%);
+  }
